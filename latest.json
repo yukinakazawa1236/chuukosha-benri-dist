@@ -1,6 +1,6 @@
 {
-  "version": "1.0.28",
+  "version": "1.0.29",
   "zip": "app.zip",
-  "sha256": "65b6b021cff4260ce02bc00945076e88cc6679e947b544b4dd1c82d7d6e6daaf",
+  "sha256": "c8d1b4cbf9744673d0f18464d4d0eb2ffa2aa0787044aa406a572041a69c200a",
   "macAppSha256": "dcddf1b36e88f7a720d89aa89288d92b96d12528a616998052458b0cbb5380d6"
 }
